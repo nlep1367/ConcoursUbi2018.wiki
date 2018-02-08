@@ -26,10 +26,11 @@ Ce script peut être rajouté directement en tant que composante à n'importe qu
 
 ### StateSync.cs
 Ce script est utilisé dans _Gym_Network_ pour montrer l'implémentation d'un state synchronisé. Il suffit de modifier l'énumération, ajuster le type de la variable synchronisé et appliquer un traitement spécifique à chaque énumération dans la fonction _ApplyState_.
-InputTest permet seulement de tester mon chef d'oeuvre et ne sera sûrement pas d'aucune utilité au moment de l'implémentation.
+InputTest permet seulement de tester mon chef d'oeuvre et ne sera sûrement d'aucune utilité au moment de l'implémentation.
 
 ## FAQS
-Un beau recensement des problèmes rencontrés qui pourraient vous sauver du temps si Iannick ou Simon ne sont pas disponible...
+Un beau recensement des problèmes rencontrés qui pourraient vous sauver du temps...
+°
 
 1. Nous avons Écran A joué par le joueur 1 et Écran B joué par le joueur 2. Lorsque je bouge le joueur 1, il bouge parfaitement sur les 2 écrans, mais le joueur 2 bouge légèrement dans la même direction que le joueur 1 et retourne à son point de départ lorsqu’aucun mouvement a lieu.
 
